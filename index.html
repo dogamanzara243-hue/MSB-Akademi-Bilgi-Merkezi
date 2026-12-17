@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b49"><meta name="description" content="MSB Akademi Bilgi Merkezi">
+<title>MSB Akademi | Bilgi Merkezi</title><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Ana içeriğe geç</a>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">MA</span><span><strong>MSB AKADEMİ</strong><small>BİLGİ MERKEZİ</small></span></a><nav><a href="#library">Kaynak kütüphanesi</a><a href="#about">Hakkında</a></nav></header>
+<main id="main">
+<section class="hero"><div><p class="eyebrow">BİLGİYE ERİŞİM PLATFORMU</p><h1>Bilgiye ulaşın.<br><span>Güvenle öğrenin.</span></h1><p class="hero-copy">Rehberleri, başvuru kaynaklarını ve eğitim içeriklerini tek bir düzenli merkezde keşfedin.</p><a class="hero-link" href="#library">Kaynakları keşfet →</a></div><div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="core"><span>MSB</span><b>BİLGİ</b></div><i class="dot dot-a"></i><i class="dot dot-b"></i></div></section>
+<section class="library" id="library"><div class="section-head"><div><p class="eyebrow">KAYNAK KÜTÜPHANESİ</p><h2>Bilgi merkezini keşfedin</h2></div><p>İhtiyacınız olan bilgiye kategori veya arama yoluyla ulaşın.</p></div>
+<div class="search-panel"><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Konu, başlık veya anahtar kelime ara..." autocomplete="off"><kbd>/</kbd></label><div class="filter-row" id="category-filters"></div></div>
+<div class="results-bar"><p id="result-count" aria-live="polite"></p><label>Sıralama <select id="sort-select"><option value="featured">Önerilen</option><option value="title">Başlığa göre</option><option value="category">Kategoriye göre</option></select></label></div>
+<div id="resource-grid" class="resource-grid" aria-live="polite"></div><div id="empty-state" class="empty-state" hidden><h3>Sonuç bulunamadı</h3><p>Arama ifadenizi veya kategoriyi değiştirmeyi deneyin.</p><button id="reset-filters">Filtreleri temizle</button></div></section>
+<section class="about" id="about"><div><p class="eyebrow">DÜZENLİ VE ERİŞİLEBİLİR</p><h2>Tek merkez.<br>Güvenilir kaynaklar.</h2></div><p>Bilgi Merkezi; konu başlıklarını, rehberleri ve kaynak bağlantılarını kolay bulunabilir biçimde sunmak için tasarlanmıştır. İçeriklerin kaynağı ve güncelliği açıkça gösterilir.</p></section>
+</main>
+<footer class="footer"><div class="brand"><span class="brand-mark">MA</span><span><strong>MSB AKADEMİ</strong><small>BİLGİ MERKEZİ</small></span></div><p>Bilgiye erişim ve sürekli gelişim.</p></footer>
+<dialog id="resource-dialog"><form method="dialog"><button class="dialog-close" aria-label="Kapat">×</button></form><div id="dialog-content"></div></dialog>
+<script src="assets/js/resources.js"></script><script src="assets/js/app.js"></script>
+</body></html>
